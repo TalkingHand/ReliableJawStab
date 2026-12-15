@@ -1,6 +1,6 @@
 version=1
 id=3841038777
-title=[42.22.2] Reliable Jaw Stab
+title=[42.23.0] Reliable Jaw Stab
 description=Your character plays the jaw stab, but the zombie just keeps walking? In multiplayer, a jaw stab that starts near the edge of the knife's range can miss. The jaw stab is chosen when the attack starts, but the hit is checked later, and in between lag corrections can move the zombie out of reach. Then no hit reaches the server and the zombie walks on.
 description=
 description=[b]A jaw stab that has started now lands. Everything else stays vanilla.[/b]

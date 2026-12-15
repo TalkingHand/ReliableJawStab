@@ -1,4 +1,4 @@
-# checked: 42.22.2
+# checked: 42.23.0 (single player pzt run 131330, combined client _alltest, 2026-12-15: 13 PASS, 0 FAIL; static: vanilla diff 42.22.2→42.23.0, Java patch bytecode, precheck). Before: 42.22.2
 # kind	target	note
 event	Events.OnWeaponSwingHitPoint	(player, weapon); fired in CombatManager.attackCollisionCheck right before calculateHitInfoList (decompiled 42.22.2 line ~995)
 java-call	IsoGameCharacter:getVariableString("ZombieHitReaction") / isCriticalHit() / isAimAtFloor() / getDotWithForwardDirection(x,y) / getForwardDirection()
